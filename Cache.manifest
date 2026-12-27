@@ -1,18 +1,14 @@
 CACHE MANIFEST
-# v1
-# Generated on 2026-12-26 10:21:43.933649
+# Exlpo PS4 14.05 - offline-cache-rev-3
 
 CACHE:
 index.html
-logo_raw.png
-goldhen.bin
+cache.html
 f.ttf
-exlpo.js
-rpc_worker_1405.js
-
-
-
-
+goldhen.bin
+main.js
+rpc_worker.js
+logo_raw.png
 
 NETWORK:
 *
